@@ -46,7 +46,7 @@ Shared Preferences [前置設定參考](http://www.androidhive.info/2012/08/andr
 				}
 			}
 
-	4.  第四部分：自訂 Headers、接收回傳的 Headers 寫這。
+	4.  第四部分：自訂 Headers 寫這。
 		1.  自訂 Headers 要複寫 getHeaders()
 		不過我的 Header 自訂 Content-Type 就會出錯，其他像是 access-token 都沒有問題，只要拿掉 Content-Type 又可以動了。
 
