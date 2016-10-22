@@ -11,9 +11,8 @@ Shared Preferences [前置設定參考](http://www.androidhive.info/2012/08/andr
 我們的要求：
 
 1.  GET
-2.  要傳登入資訊 (格式：JSON)
-3.  要傳入 Headers (access-token 等等) 且有格式要求 (JSON)
-4.  要接收回傳值並顯示
+2.  要傳入 Headers (access-token 等等) 且有格式要求 (JSON)
+3.  要接收回傳值並顯示
 
 作法：
 
